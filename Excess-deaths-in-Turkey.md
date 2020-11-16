@@ -1,3 +1,7 @@
+UPDATE 16.11.2020
+![Excess deaths in Turkey](https://github.com/gucluyaman/Excess-mortality-in-Turkey/blob/master/images/ExcessDeaths.20201116.jpg)
+
+09.30.2020
 ![Excess deaths in Turkey](https://github.com/gucluyaman/Excess-mortality-in-Turkey/blob/master/images/Turkey-Excess-Deaths-2020.09.30.jpg)
 
 Excess deaths by Pupulation
